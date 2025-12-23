@@ -13,7 +13,7 @@ Pretty exciting right!?
 This will help you land a job/meet the education outcomes
 ...
 
-[Next page](dummy)
+[Next page](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/Meet-Ollama)
 
 ## Resources
 If you have questions about how to use this Github Wiki, as a friend, or check out [this website](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis) for more details.
