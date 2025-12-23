@@ -56,7 +56,7 @@ Ollama is a software tool that allows you to run Large Language Models (usually 
 This means that you will probably get 'better' results using the LLMs that you are used to. But those might not be an option for your business.
 
 ## Information Security
-In case you don't know yet, uploading other peoples information into ChatGPT — or its friends — can be an information security violation beaking agreements like [Copyright Law](https://www.copyright.gov/title17/), [HIPAA](https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html), and [GDPR](https://gdpr-info.eu/). Think uploading someone else's intelectual property (IP), a companies trade secrets, or even a professor's questions on homework. All of that information is inherently valuable and when disclosed to a cloud-based LLM, shares that information unintentionally with other people.
+In case you don't know yet, uploading other peoples information into ChatGPT — or its friends — can be an information security violation beaking agreements like [Copyright Law](https://www.copyright.gov/title17/), [HIPAA](https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html), and [GDPR](https://gdpr-info.eu/). Think uploading someone else's intelectual property (IP), a companies trade secrets, or even a professor's homework questions. All of that information is inherently valuable and, when disclosed to a cloud-based LLM, shares that information unintentionally with other people.
 
 A foreign actor outside OpenAI could hack into ChatGPT and see the content that you've uploaded and use it how they wish. Alternatively, some employees within OpenAI might have access to your prompts and responses.
 
