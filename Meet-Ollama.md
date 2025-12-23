@@ -50,14 +50,12 @@ Hey Chat, what is Ollama and why might people want to use it instead of you?
 
 Yup, that about sums it up.
 
-** Ollama
-
+## Ollama
 Ollama is a software tool that allows you to run Large Language Models (usually called LLMS, think ChatGPT, Copilot, Gemeni) on you own laptop/pc (we typically refer to this as 'running local', or 'running locally'). This comes with pros and cons as outlined above. Running it locally is more difficult, slower, and (potentially) more securely.
 
 This means that you will probably get 'better' results using the LLMs that you are used to. But those might not be an option for your business.
 
-** Information Security
-
+## Information Security
 In case you don't know yet, uploading other peoples information into ChatGPT — or its friends — can be an information security violation beaking agreements like [Copyright Law](https://www.copyright.gov/title17/), [HIPAA](https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html), and [GDPR](https://gdpr-info.eu/). Think uploading someone else's intelectual property (IP), a companies trade secrets, or even a professor's questions on homework. All of that information is inherently valuable and when disclosed to a cloud-based LLM, shares that information unintentionally with other people.
 
 A foreign actor outside OpenAI could hack into ChatGPT and see the content that you've uploaded and use it how they wish. Alternatively, some employees within OpenAI might have access to your prompts and responses.
