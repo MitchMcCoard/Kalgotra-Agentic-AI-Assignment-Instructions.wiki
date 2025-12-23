@@ -60,7 +60,7 @@ A foreign actor outside OpenAI could hack into ChatGPT and see the content that 
 
 So what?
 
-So... if you get a job after you graduate and need to use AI to get your work done, said company might have a problem with you uploading their trade secrets (or simply using) ChatGPT. This is where something like Ollama can come in clutch.
+So... if you get a job after you graduate and need to use AI to get your work done, said company might have a problem with you uploading their trade secrets to (or simply using) ChatGPT. This is where something like Ollama can come in clutch.
 Even if running an LLM locally is slower than running it on the cloud, the information never leaves your computer, never passes your firewall, and (generally) won't break the information security rules that you've probably agreed to.
 
 > [!WARNING]
