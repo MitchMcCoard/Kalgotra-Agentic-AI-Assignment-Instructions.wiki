@@ -73,3 +73,5 @@ In sum, we're choosing to use a local LLM because you can use it regardless of y
 > * What is Ollama?
 > * Name some advantages and disadvantages of running an LLM locally.
 > * Are you stoked out of your mind to get started? (Correct answer: Yes)
+
+[Next page](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/Installing-relevant-software)
