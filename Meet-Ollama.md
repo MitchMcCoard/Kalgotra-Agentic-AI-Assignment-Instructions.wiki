@@ -48,7 +48,7 @@ Hey Chat, what is Ollama and why might people want to use it instead of you?
 > 
 > People who want top-tier language understanding, the latest updates, built-in tools (search, plugins), and a friendly web UI often stick with cloud services like ChatGPT because that experience is ready to use without needing powerful hardware or setup.
 
-Yup, that about sums it up.
+Yup, that's a pretty good summary, but I'll add a few notes about what I think you should remember
 
 ## Ollama
 Ollama is a software tool that allows you to run Large Language Models (usually called LLMS, think ChatGPT, Copilot, Gemeni) on you own laptop/pc (we typically refer to this as 'running local', or 'running locally'). This comes with pros and cons as outlined above. Running it locally is more difficult, slower, and (potentially) more securely.
