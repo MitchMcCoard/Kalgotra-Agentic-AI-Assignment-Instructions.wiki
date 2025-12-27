@@ -21,3 +21,8 @@ It might also be important, especially with Ollama, to note how much free space 
 
 If you do not have a machine readily available that can meet the requirements necessary to complete this assignment (I realize there may be quite a few of you as this is an intensive assignment) reach out to me and we will make certain arrangements.
 
+## Install
+### Ollama
+Visit https://ollama.com/download and install Ollama.
+
+Check ollama is installed an running by visiting 
