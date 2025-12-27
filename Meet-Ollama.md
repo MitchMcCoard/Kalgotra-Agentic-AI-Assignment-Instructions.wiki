@@ -68,7 +68,7 @@ Even if running an LLM locally is slower than running it on the cloud, the infor
 > [!WARNING]
 > This is not legal advise. You're adults. Don't do things you said you won't.
 
-In sum, we're choosing to use a local LLM because you can use it regardless of your business context, even with your sensitive datasets. After finishing this page, you should be able to answer the following questions:
+In sum, we're choosing to use a local LLM because you can use it regardless of your business context — even with your sensitive datasets. After finishing this page, you should be able to answer the following questions:
 > [!IMPORTANT]
 > * What is Ollama?
 > * Name some advantages and disadvantages of running an LLM locally.
