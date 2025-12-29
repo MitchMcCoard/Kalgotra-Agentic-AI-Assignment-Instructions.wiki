@@ -15,14 +15,27 @@ For windows machines, it is particularly important to note if you need the 32 or
 
 Mac's don't really need to worry about the 32 vs 64 bit processors, they only sell 64 bit nowadays. But they did make a recent change in the way they make their chips that significantly changes the way it processes (for better or worse). If you have a newer M1 (M2, M3, etc...) chip, that's important for some software instalations. [You can easily check](https://tecadmin.net/apple-silicon-vs-intel-identify-mac-processor/) by going to the apple in the top left > About This Mac > Chip.
 
-## Hardware requirements (Disk space/Ram
+## Hardware requirements eg. Disk space and Ram
 
-It might also be important, especially with Ollama, to note how much free space you have on your machine as well as how much RAM you have. If you try to install the software and run out of space, the installation will fail and you will need to make more room before you can install. If you have a few GPUs you can control the settings in Ollama to use, or not use, the GPUs at your discretion.
+It might also be important, especially with Ollama, to note how much free space you have on your machine as well as how much RAM you have. If you try to install the software (or more likely the actual model) and run out of space, the installation will fail and you will need to make more room before you can install. We need at least `5 GB` in order to use a useful model, but `20 GB` is preferred.
 
 If you do not have a machine readily available that can meet the requirements necessary to complete this assignment (I realize there may be quite a few of you as this is an intensive assignment) reach out to me and we will make certain arrangements.
 
-## Install
-### Ollama
+## Install Ollama
 Visit https://ollama.com/download and install Ollama.
 
-Check ollama is installed an running by visiting 
+If you have any questions about installing, the first 2 minutes of [this video](https://www.youtube.com/watch?v=VBFndrvxpCI) does a pretty good job of walking you trhough it.
+
+Check ollama is installed an running by visiting http://localhost:11434/ in your favorite browser. You should see something like `Ollama is running`
+<img width="791" height="151" alt="image" src="https://github.com/user-attachments/assets/d1bd9347-0fd1-4d3a-ac81-b47fd8ff39a7" />
+
+If you see that ollama is running, try pulling a model down to play with.
+You'll need internet to do that, as well as some patience. It may take a while to 'pull the manifest'.
+
+Open a command line interface (like powershell, or terminal) and run the command `ollama run llama3:instruct`
+Again, the [same video as above](https://www.youtube.com/watch?v=VBFndrvxpCI&t=93s) will walk you through this in windows if you need some guidance.
+
+Hopefully, after the download is complete, you will see a message like `>>> Send a message (/? for help)`
+Go ahead and type something as if you were chatting with someone.
+Congrats! You just used an LLM on you local computer! 
+
