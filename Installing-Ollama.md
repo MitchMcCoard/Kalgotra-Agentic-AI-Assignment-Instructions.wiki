@@ -82,7 +82,7 @@ curl http://localhost:11434/api/generate -d '{
 ```
 
 ## Conclusion
-Awesome work, this is pretty cool stuff! Next up we will work on [intalling Knime].
+Awesome work, this is pretty cool stuff! Next up we will work on [intalling Knime](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/Installing-Knime).
 
 > [!IMPORTANT]
 > Reflect briefly on what you've done today. Ask yourself, how is this making me a more competetive candidate? How can I use technology like this at my future job?
