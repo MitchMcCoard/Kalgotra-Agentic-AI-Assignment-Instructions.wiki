@@ -38,6 +38,9 @@ should have installed Ollama and been able to get it running.
 	 `ollama --version`
 Alternatively you could visit http://localhost:11434/ in your favorite browser. You should see something like `Ollama is running`
 <img width="791" height="151" alt="image" src="https://github.com/user-attachments/assets/d1bd9347-0fd1-4d3a-ac81-b47fd8ff39a7" />
+
+If you have any questions about installing, the first 2 minutes of [this video](https://www.youtube.com/watch?v=VBFndrvxpCI) does a pretty good job of walking you trhough it.
+
 ## Part 2: Running Your First Model
 1. Pull and run the `llama3:instruct` model with the following command
 	`ollama run llama3:instruct`
