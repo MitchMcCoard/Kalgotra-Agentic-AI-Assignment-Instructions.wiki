@@ -92,4 +92,24 @@ Awesome work, this is pretty cool stuff! Next up we will work on [intalling Knim
 > [!NOTE]
 > Ollama, by default, is always running in the background. I prefer to manually turn it off and on. Below I'll outline how to do that, but it is not necessary for the completion of this assignment.
 
-1. 
+Disable startup on login:
+Ollama for Windows and macOS register as a login item during installation.  You can disable this if you prefer not to have Ollama automatically start.  Ollama will respect this setting across upgrades, unless you uninstall the application.
+
+**Windows**
+- In `Task Manager` go to the `Startup apps` tab, search for `ollama` then click `Disable`
+
+**MacOS**
+- Open `Settings` and search for "Login Items", find the `Ollama` entry under "Allow in the Background`, then click the slider to disable.
+[source](https://github.com/ollama/ollama/blob/main/docs/faq.mdx#how-can-i-stop-ollama-from-starting-when-i-login-to-my-computer)
+
+Now that Ollama doesn't start on login, you'll need to start it (and turn it off) each time you use it.
+
+You can do that by running `ollama serve` in the terminal of your choice. If you run an ollama command before this one, it will automatically run ollama, making it more difficult to turn it off when you are done. When you are finished using Ollama, simply `ctrl+C` to cancel the ollama serve process and turn it off.
+
+If Ollama has been started (either on login or any other means) you can find it's process by using the command `tasklist | findstr ollama` for windows or `ps aux | grep ollama` for mac/linux. Take note of the running process and kill it with `taskkill /PID ####` (Windows) or `kill ####` (mac/Linux) where #### is the process ID number of the ollama serve command.
+There may be multiple processes being ran by Ollama, and Ollama serve is like the father of them all. If you kill it, then it will kill all of the others. But if you kill another smaller one, then ollama serve will respawn the other process. So if you find more than one process, try killing it, then look again. If the process has respawned, you killed the wrong process. Kill the other, and check again.
+After killing a process, you may need to wait a few moments (less than 20 seconds) for the process to wrap up and terminate.
+
+
+To see which models are currently loaded into memory use `ollama ps`.
+
