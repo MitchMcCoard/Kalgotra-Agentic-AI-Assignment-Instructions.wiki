@@ -69,8 +69,7 @@ I recommend using postman because it is easier to understand. If you are familia
 }
    ```
 8. Click Send!
-<img width="1392" height="912" alt="image" src="https://github.com/user-attachments/assets/cee0b2c6-9390-4058-9021-6be1fa300cce" />
-
+<img width="967" height="912" alt="image" src="https://github.com/user-attachments/assets/8dea70bf-2794-465a-811a-e6b2de80bac8" />
 
 ### Using Curl
 Run the Curl version of the above request in your terminal:
