@@ -75,8 +75,8 @@ I recommend using postman because it is easier to understand. If you are familia
 Run the Curl version of the above request in your terminal:
 ``` Curl
 curl http://localhost:11434/api/generate -d '{
-	  "model": "llama3:instruct", //any models pulled from Ollama can be replaced here
-	  "prompt": "Write a haiku about computers.", //The prompt should be written here
+	  "model": "llama3:instruct",
+	  "prompt": "Write a haiku about computers.",
           "stream": false
 }'
 ```
