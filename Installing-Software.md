@@ -121,4 +121,4 @@ There is a well documented [Instalation Guide](https://docs.knime.com/ap/latest/
 > [!NOTE]
 > When you go to the [Download page](https://www.knime.com/downloads) you do not need to register to download knime. But you do need to accept the terms.
 
-Be sure to note which type of processor you have, as noted above
+Be sure to note which type of processor you have, as noted [above](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/Installing-Software#operating-system)
