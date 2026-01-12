@@ -113,3 +113,10 @@ After killing a process, you may need to wait a few moments (less than 20 second
 
 To see which models are currently loaded into memory use `ollama ps`.
 
+# Install Knime
+
+Installing Knime will be very similar to installing Ollama.
+There is a well documented [Instalation Guide](https://docs.knime.com/ap/latest/analytics_platform_installation_guide/) if you have any questions.
+
+> [!NOTE]
+> When you go to the [Download page](https://www.knime.com/downloads) you do not need to register to download knime. But you do need to accept the terms.
