@@ -1,4 +1,4 @@
-Most of you have some experinece iinstalling software on your laptop/pc (hereafter machine), so most of this shouldn't be new to you. I will however point out some basic things that you need to be aware of when installing software.
+Most of you have some experinece installing software on your laptop/pc (hereafter machine), so most of this shouldn't be new to you. I will however point out some basic things that you need to be aware of when installing software.
 
 ## Operating System
 
