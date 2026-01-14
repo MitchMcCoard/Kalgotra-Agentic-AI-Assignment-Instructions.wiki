@@ -9,7 +9,7 @@ Let's get aquainted with it by building a **quick workflow**.
 
 ## This is a header 2
 
-[This is a link](www.google.com)
+[This is a link](https://www.google.com/)
 
 This is an example of an `inline code snippet`, it uses back ticks.
 
