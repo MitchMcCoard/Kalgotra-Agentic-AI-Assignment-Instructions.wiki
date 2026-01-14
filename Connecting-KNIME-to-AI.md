@@ -10,3 +10,5 @@ I'm thinking the tutorial of one of the first workflows we built, which uses the
 > 2. How to connect to your local Ollama instance
 > 3. How to use the OpenAI Authenticator, OpenAI LLM Selector and, LLM Prompter nodes
 > 4. How to process a dataset to engineer new features based on a string variable
+
+[Next page](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/A-KNIME-AI-chat-interface)
