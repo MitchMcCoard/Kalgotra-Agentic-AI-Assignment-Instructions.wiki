@@ -48,4 +48,6 @@ Good resource: https://docs.knime.com/ap/latest/analytics_platform_user_guide/
 > By the end of this tutorial you should know:
 > 1. What a workspace and workflow are
 > 2. How to interact with the Knime user interface (like using the workflow editor, node repository, and node monitor to configure, execute, reset, and debug nodes) and
-> 3. How to run and debug your first workflow in knime 
+> 3. How to run and debug your first workflow in knime
+
+[Next page](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/Connecting-KNIME-to-AI)
