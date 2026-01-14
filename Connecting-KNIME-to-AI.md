@@ -5,7 +5,8 @@ I'm thinking the tutorial of one of the first workflows we built, which uses the
 
 
 > [!Important]
-> By the end of this assignment you should understand how KNIME talks to AI models (or any other application).
-> How to connect to your local Ollama instance
-> How to use the LLM Prompter Node
-> Process a dataset to engineer new features based on a string variable
+> By the end of this assignment you should understand:
+> 1. How KNIME talks to AI models (or any other application).
+> 2. How to connect to your local Ollama instance
+> 3. How to use the OpenAI Authenticator, OpenAI LLM Selector and, LLM Prompter nodes
+> 4. How to process a dataset to engineer new features based on a string variable
