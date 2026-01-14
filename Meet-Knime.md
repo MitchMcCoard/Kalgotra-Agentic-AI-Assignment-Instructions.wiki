@@ -13,7 +13,7 @@ Let's get aquainted with it by building a **quick workflow**.
 
 This is an example of an `inline code snippet`, it uses back ticks.
 
-If you want a code block like below, then use htree backticks
+If you want a code block like below, then use three backticks
 ``` python
 # This is a hello world print script
 print("Hello World")
