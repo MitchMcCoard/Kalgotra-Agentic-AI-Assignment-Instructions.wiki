@@ -40,3 +40,9 @@ This is a bulleted unordered list:
 * fast
 * effective
 * incredible
+
+Good resource: https://docs.knime.com/ap/latest/analytics_platform_user_guide/
+
+
+> [!IMPORTANT]
+> By the end of this tutorial you should know: What a workspace and workflow are, how to run your first workflow in knime, how to use the Node monitor, workflow editor, node repository, how to configure, execute, and reset a node, and how to debug a workflow. 
