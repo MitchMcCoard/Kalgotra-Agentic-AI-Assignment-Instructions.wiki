@@ -7,3 +7,4 @@ For this one, I'm imagining building one or two tools outlined belowe (which we 
 > 2. Check for logical errors
 > 3. Impute missing variables
 > 4. Topic Modeling (I'm not sure about this one. Might be too much to include in this tutorial)
+[Next page](https://github.com/MitchMcCoard/Kalgotra-Agentic-AI-Assignment-Instructions/wiki/Building-an-Agent)
