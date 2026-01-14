@@ -11,3 +11,32 @@ Let's get aquainted with it by building a **quick workflow**.
 
 [This is a link](www.google.com)
 
+This is an example of an `inline code snippet`, it uses back ticks.
+
+If you want a code block like below, then use htree backticks
+``` python
+# This is a hello world print script
+print("Hello World")
+```
+
+Sometimes I use block quotes as well, those use the > symbol. Someone on reddit said:
+> Knime is the best because lah blah blah. It has these 3 exciting features:
+>
+> 1. Interesting
+> Some words about it
+>
+> 2. Other things
+> More words
+>
+> 3. It's fun to use
+> I mean, relatively
+
+Numbered and unordered lists are also automatically formatted.
+1. Step 1
+2. Step 2
+3. Step 3
+
+This is a bulleted unordered list:
+* fast
+* effective
+* incredible
