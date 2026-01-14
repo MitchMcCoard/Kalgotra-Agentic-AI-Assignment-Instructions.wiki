@@ -1,6 +1,6 @@
 Building a workflow that leverages an LLM.
 
-I'm thinking the tutorial of one of the first workflows we built, which uses the LLM and iterates through a spreadsheet.
+I'm thinking the tutorial of the workflow titled AI_Categorization, which uses the LLM and iterates through a spreadsheet.
 
 
 
