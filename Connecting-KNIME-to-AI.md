@@ -2,6 +2,7 @@ Building a workflow that leverages an LLM.
 
 I'm thinking the tutorial of the workflow titled AI_Categorization, which uses the LLM and iterates through a spreadsheet.
 
+First go over connecting to Ollama, and make an additional note about how you can connect to traditional cloud platforms like OpenAI, or to our class one if you don't have the harddrive space.
 
 
 > [!Important]
