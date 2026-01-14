@@ -45,4 +45,7 @@ Good resource: https://docs.knime.com/ap/latest/analytics_platform_user_guide/
 
 
 > [!IMPORTANT]
-> By the end of this tutorial you should know: What a workspace and workflow are, how to run your first workflow in knime, how to use the Node monitor, workflow editor, node repository, how to configure, execute, and reset a node, and how to debug a workflow. 
+> By the end of this tutorial you should know:
+> 1. What a workspace and workflow are
+> 2. How to interact with the Knime user interface (like using the workflow editor, node repository, and node monitor to configure, execute, reset, and debug nodes) and
+> 3. How to run and debug your first workflow in knime 
