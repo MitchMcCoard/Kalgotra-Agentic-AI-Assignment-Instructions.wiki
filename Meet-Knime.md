@@ -5,7 +5,7 @@ Let's get aquainted with it by building a **quick workflow**.
 
 # This is a header 1
 
-<## h1> this is a header </h1>
+<h1> this is a header </h1>
 
 ## This is a header 2
 
