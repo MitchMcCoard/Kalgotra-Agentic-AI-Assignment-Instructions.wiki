@@ -1,7 +1,12 @@
 Knime is an open-source no-code solution that allows you analyze and visualize data. It's somewhere between using an app (like Excel, Tableau, or Power BI) and code (like Python or R).
 
-Let's get aquainted with it by building a **quick workflow**.
+Let's get acquainted with it by building a **quick workflow**.
 
+Be sure to note the different views available in KNIME, like the differences between old and new.
+This is where you can find everything in the new view
+"""" in the old view
+
+We'll use the new view moving forward.
 
 # This is a header 1
 
