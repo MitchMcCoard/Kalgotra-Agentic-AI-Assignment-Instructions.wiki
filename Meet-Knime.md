@@ -1,10 +1,11 @@
 Knime is an open-source no-code solution that allows you analyze and visualize data. It's somewhere between using an app (like Excel, Tableau, or Power BI) and code (like Python or R).
 
-Let's get acquainted with it by building a **quick workflow**.
+If you're already familiar with KNIME, then feel free to skip this page, but for those of you who are new to it there is a [well-done playlist](https://www.youtube.com/watch?v=5LWMc8WZmdw&list=PLz3mQ6OlTI0Yea1turb9xwBc2ZvlsvJww&pp=0gcJCbUEOCosWNin) by KNIME that gets you up and running quickly. Each of the videos are around 3 minutes or less, so you can watch all of these pretty quickly.
 
-Be sure to note the different views available in KNIME, like the differences between old and new.
-This is where you can find everything in the new view
-"""" in the old view
+I recommend following along with video 5, building your own workflow, but I don't require it.
+
+>[!Note]
+> KNIME recently updated its user interface, and I find it very intuitive; however, many of the online tutorials use the old interface. Feel free to use whichever you are most comfortable with. I will be using the new interface.
 
 We'll use the new view moving forward.
 
